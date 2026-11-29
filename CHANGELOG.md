@@ -8,3 +8,4 @@
 - Separate development and distribution packages.
 - Public project repository initialized; downloadable release pending rights review.
 - Adopted CC BY-NC-SA 4.0 for original project materials, consistent with EquWord.
+- Adopted a single public repository for rights-cleared development sources and GitHub Releases; deferred Zenodo registration.

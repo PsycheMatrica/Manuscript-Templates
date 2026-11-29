@@ -33,4 +33,6 @@ Original project materials for which the author holds the necessary rights are l
 
 ## Version and citation
 
-The first public release is planned as v1.0.0. A DOI and release citation will be added only when issued. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
+The first public release is planned as v1.0.0. This public repository is the single source of truth for development and distribution; rights-cleared editable templates, Markdown guides, and their images will be maintained alongside the project documentation. Ready-to-use ZIP packages will be published through GitHub Releases. A separate private development repository is not required.
+
+Citation is optional. If citing the project, use the author, title, year of release, version, and version-specific GitHub release URL. DOI registration through Zenodo is deferred and may be reconsidered if the collection grows or long-term scholarly archiving becomes useful. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
