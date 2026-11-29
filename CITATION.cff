@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you cite this project, please cite the released version you used."
+message: "Citation is appreciated but not required merely for using a template. If citing this project, cite the released version used; sharing licensed materials remains subject to CC BY-NC-SA 4.0."
 title: "Manuscript Templates"
 type: software
 authors:
@@ -9,3 +9,4 @@ authors:
     email: g.cho@psychematrica.org
 url: "https://psychematrica.org/software/manuscript-templates/"
 repository-code: "https://github.com/PsycheMatrica/Manuscript-Templates"
+license: CC-BY-NC-SA-4.0

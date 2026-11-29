@@ -4,7 +4,7 @@ Only project metadata and original project documentation are currently public. D
 
 1. Confirm that the Bow Valley College source permits public distribution of the adaptation, or independently rebuild the template using APA Style guidance without copying the original file.
 2. Review Microsoft screenshot permission terms. The current guides contain cropped screenshots and privacy redactions; Microsoft's published screenshot terms restrict alteration and use of portions. Obtain applicable permission, use screenshots that comply with the conditions, or replace the affected images with rights-cleared illustrations.
-3. Select a license for original contributions; do not apply it to third-party material beyond the rights actually held.
+3. The project license is CC BY-NC-SA 4.0 for original contributions for which the author holds the necessary rights (see LICENSE.txt). Do not apply it to third-party material beyond the rights actually held. Clearly identify any third-party material and its separate terms before release.
 4. Review and approve the source package and user guides. After release, update the website download, repository, documentation, release and citation links.
 5. Set up Zenodo for the repository, verify the archived files, and add the issued concept DOI and release DOI.
 

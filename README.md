@@ -25,7 +25,11 @@ OpenAI’s ChatGPT was used to assist with implementing the Word template, draft
 
 ## Acknowledgment and rights
 
-The initial APA 7 template was adapted from the [Bow Valley College Library & Learning Commons APA 7 formatting resource](https://bowvalleycollege.libguides.com/apa7/formatting). This project is not affiliated with or endorsed by the American Psychological Association or Microsoft. Release and reuse terms are pending rights review; see [RIGHTS-REVIEW.md](RIGHTS-REVIEW.md).
+The initial APA 7 template was adapted from the [Bow Valley College Library & Learning Commons APA 7 formatting resource](https://bowvalleycollege.libguides.com/apa7/formatting). This project is not affiliated with or endorsed by the American Psychological Association or Microsoft. Public release of the existing template and guides is pending third-party rights review; see [RIGHTS-REVIEW.md](RIGHTS-REVIEW.md).
+
+## License
+
+Original project materials for which the author holds the necessary rights are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Attribution–NonCommercial–ShareAlike), consistent with EquWord. See [LICENSE.txt](LICENSE.txt) for the scope and full legal text. Third-party material is excluded unless separately licensed. Using a template does not by itself subject a researcher's original manuscript to this license. Citation is appreciated but not required merely for using a template.
 
 ## Version and citation
 
