@@ -26,13 +26,14 @@ The Markdown guides and their images are the documentation source of truth. Gene
 
 1. Complete [RIGHTS-REVIEW.md](RIGHTS-REVIEW.md) and approve the exact source and distribution files.
 2. Commit the reviewed Word template, English/Korean Markdown guides, rights-cleared images, and any necessary third-party notices under the appropriate template directory.
-3. Generate the two PDF guides. Confirm version and citation metadata, apply CC BY-NC-SA 4.0 only to rights-cleared original project material, and include LICENSE.txt and any required third-party notices in the distribution ZIP. Verify the Word template, PDF guides, links, and archive contents.
+3. Before publishing the first release, enable this repository in [Zenodo's GitHub integration](https://zenodo.org/account/settings/github/). Use the existing CITATION.cff metadata, including the CC BY-NC-SA 4.0 license. Generate the two PDF guides. Confirm version and citation metadata, apply CC BY-NC-SA 4.0 only to rights-cleared original project material, and include LICENSE.txt and any required third-party notices in the distribution ZIP. Verify the Word template, PDF guides, links, and archive contents.
 4. Update the changelog and citation metadata. Publish the first GitHub release with tag `v1.0.0` and attach the distribution ZIP under the stable asset filename `APA7_Methodological_Paper.zip`. The ZIP should contain the Word template, the two PDF guides, the license, and any necessary third-party notices. Do not attach the developer source ZIP. For future templates use distinct stable filenames; include all currently supported templates with each collection-wide release so latest-release asset links continue to work.
-5. Verify the public release and download; update the Manuscript Templates record in `PsycheMatrica/LabPage` with the stable download URL, release links, and version-specific citation information. A GitHub release URL is sufficient; no DOI is required.
+5. Verify the public release and download; update the Manuscript Templates record in `PsycheMatrica/LabPage` with the stable download URL and release links.
+6. Verify the automatic Zenodo archive of the tagged release, its creator, license, version, archived files, and both the all-version Concept DOI and version-specific DOI. Zenodo's GitHub integration archives the tagged repository; do not assume separate release assets are included. If the distribution ZIP is not archived and it is needed for preservation, include the reviewed ZIP or its contents in the tagged source tree before release. Add the verified Concept DOI to the README, CITATION.cff, and the website with version-specific citation guidance. Never guess identifiers.
 
-## Optional scholarly archiving
+## Scholarly archiving
 
-Zenodo registration is deferred. It is not a prerequisite for a GitHub release or website distribution. Reconsider it if long-term scholarly preservation or DOI-based citation becomes useful. If a DOI is issued in the future, verify the archived files and record the actual identifiers.
+Zenodo is part of the planned release workflow. Enable the repository before publishing the first release and keep it enabled for subsequent releases. See the [official integration guide](https://help.zenodo.org/docs/github/enable-repository/) and [release archiving guide](https://help.zenodo.org/docs/github/archive-software/github-upload/).
 
 Proposed first release asset URL (will work only after a matching public release is published):
 

@@ -10,3 +10,14 @@ authors:
 url: "https://psychematrica.org/software/manuscript-templates/"
 repository-code: "https://github.com/PsycheMatrica/Manuscript-Templates"
 license: CC-BY-NC-SA-4.0
+abstract: >-
+  A collection of Microsoft Word manuscript templates for academic writing,
+  beginning with an APA 7 template tailored to methodological research.
+  The templates provide predefined styles and manuscript structure,
+  automated numbering, and cross-references for equations, tables,
+  figures, and appendices, with English and Korean user guides.
+keywords:
+  - manuscript preparation
+  - academic writing
+  - Microsoft Word
+  - APA 7
