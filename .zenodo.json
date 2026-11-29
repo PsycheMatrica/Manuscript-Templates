@@ -1,0 +1,33 @@
+{
+  "title": "Manuscript Templates",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-nc-sa-4.0",
+  "publication_date": "2026-11-29",
+  "creators": [
+    {
+      "name": "Cho, GyeongCheol",
+      "affiliation": "PsycheMatrica Lab"
+    }
+  ],
+  "description": "<p>Reusable Microsoft Word manuscript templates, beginning with an independently implemented APA 7 methodological-paper template. Includes predefined styles, Method/Simulation/Illustration/Discussion structure, automated captions and cross-references, appendices, English and Korean guides, and original instructional schematics.</p><p>No citation or acknowledgment is required merely for using these templates to prepare a manuscript.</p><p>Redistribution of original project materials and adaptations remains subject to CC BY-NC-SA 4.0. Using a template does not itself license an author’s original manuscript under these terms. Identifiers support preservation and version identification.</p><p>Developed by GyeongCheol Cho, PsycheMatrica Lab. Contact: g.cho@psychematrica.org. OpenAI ChatGPT assisted with implementation, guide drafting and translation, and package checks. GyeongCheol Cho directed the project and is responsible for its contents.</p><p>EquWord is a separately distributed optional tool; its policy is unchanged. The tagged source contains the ready-to-use ZIP under dist/.</p>",
+  "keywords": [
+    "manuscript preparation",
+    "academic writing",
+    "Microsoft Word",
+    "APA 7"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/PsycheMatrica/Manuscript-Templates",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://psychematrica.org/software/manuscript-templates/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

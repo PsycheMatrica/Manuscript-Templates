@@ -17,7 +17,9 @@ Manuscript Templates is a collection of Microsoft Word templates developed by Ps
 
 A macro-free Microsoft Word template (.dotx) tailored to methodological research, with Method, Simulation, Illustration, and Discussion sections. It includes APA 7 styles, numbered equations, tables, figures and appendices, and in-text cross-references. The illustrated English and Korean guides cover desktop Word for Windows. Always adapt the manuscript to the target journal's instructions.
 
-**Availability:** The first public release (v1.0.0) is being prepared. The template and guides will be added after the release and rights review. No downloadable release is currently available.
+**Version:** v1.0.0. [Download the latest package](https://github.com/PsycheMatrica/Manuscript-Templates/releases/latest/download/APA7_Methodological_Paper.zip) or browse the [release history](https://github.com/PsycheMatrica/Manuscript-Templates/releases). The package contains the macro-free Word template, English and Korean PDF guides, license, and rights notice.
+
+[Template and guides](templates/APA7/Methodological-Paper/README.md) · [English guide](templates/APA7/Methodological-Paper/docs/README.en.md) · [한국어 안내서](templates/APA7/Methodological-Paper/docs/README.ko.md)
 
 ## Complementary tool
 
@@ -29,7 +31,7 @@ OpenAI’s ChatGPT was used to assist with implementing the Word template, draft
 
 ## Acknowledgment and rights
 
-The initial APA 7 template was adapted from the [Bow Valley College Library & Learning Commons APA 7 formatting resource](https://bowvalleycollege.libguides.com/apa7/formatting). This project is not affiliated with or endorsed by the American Psychological Association or Microsoft. Public release of the existing template and guides is pending third-party rights review; see [RIGHTS-REVIEW.md](RIGHTS-REVIEW.md).
+The v1.0.0 template is independently implemented in a newly constructed OOXML package using public APA Style guidance. Earlier working versions referred to the Bow Valley College formatting resource; the College's template file and content are not distributed. The guides use eleven original instructional schematics in place of Microsoft screenshots. See [RIGHTS-REVIEW.md](RIGHTS-REVIEW.md) for provenance and scope. This project is not affiliated with or endorsed by the American Psychological Association or Microsoft.
 
 ## License
 
@@ -37,6 +39,10 @@ Original project materials for which the author holds the necessary rights are l
 
 ## Version and archiving
 
-The first public release is planned as v1.0.0. This public repository is the single source of truth for development and distribution; rights-cleared editable templates, Markdown guides, and their images will be maintained alongside the project documentation. Ready-to-use ZIP packages will be published through GitHub Releases. A separate private development repository is not required.
+This public repository is the single source of truth for development and distribution. It maintains the editable template, Markdown guides, original SVG illustrations, PDF guides, and build sources. The reviewed ZIP is also stored under `dist/` so it is included in the tagged source archive preserved by Zenodo. GitHub Releases provides the primary ready-to-use download.
 
 Bibliographic metadata and persistent identifiers are provided for version identification and long-term preservation. The project will be archived through the GitHub–Zenodo integration. The all-version Concept DOI and version-specific DOI will be recorded after Zenodo issues them; the GitHub release remains the primary download source. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
+
+## Rebuilding
+
+`build_template.py` constructs the Word package without reading an existing template (Python 3 with lxml). `build_guides.cjs` prints the Markdown and SVG guide sources to PDF (Node.js with marked and Playwright Chromium). PDF generation also requires fonts covering Korean, such as Malgun Gothic on Windows. The committed guides were rendered and visually checked on Windows. The template was opened in desktop Microsoft Word, its fields updated, and its PDF output inspected. See [validation.json](validation.json).

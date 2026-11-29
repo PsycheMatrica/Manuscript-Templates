@@ -10,10 +10,10 @@ License summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
 Official legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
 
 Application notes (not additional license conditions):
-Third-party content, including source-template material and Microsoft
-product screenshots, is not licensed by this notice; any applicable
-third-party rights or permissions remain in effect. The existing APA 7
-template and guides are pending release and rights review. See RIGHTS-REVIEW.md.
+Linked third-party resources remain subject to their own terms. The v1.0.0
+Word package is independently implemented, and the guide illustrations are
+original schematics. The Bow Valley College template and Microsoft product
+screenshots are not included. See RIGHTS-REVIEW.md.
 
 This license does not claim rights in original manuscripts or other
 independent content created by users. Using a template does not by itself

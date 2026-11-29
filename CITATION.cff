@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "No citation or acknowledgment is required merely for using these templates to prepare a manuscript. Metadata is provided for version identification and archiving. Redistribution of licensed materials remains subject to CC BY-NC-SA 4.0."
 title: "Manuscript Templates"
 type: software
+version: 1.0.0
+date-released: 2026-11-29
 authors:
   - family-names: Cho
     given-names: GyeongCheol

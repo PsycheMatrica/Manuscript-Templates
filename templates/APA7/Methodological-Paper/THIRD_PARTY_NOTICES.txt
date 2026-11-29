@@ -1,0 +1,11 @@
+Manuscript Templates v1.0.0
+
+Copyright 2026 GyeongCheol Cho. Original template, guide text, and instructional diagrams: CC BY-NC-SA 4.0. Contact: g.cho@psychematrica.org.
+
+No citation or acknowledgment is required merely for using these templates to prepare a manuscript. Redistribution of the licensed project materials and adaptations remains subject to the license.
+
+The release template is independently implemented in a new OOXML package. Earlier working versions referred to a Bow Valley College template; that source package and its content are not included in this release. No Microsoft screenshots, icons, logos, or font files are distributed. The guide diagrams are original schematics and do not reproduce the Microsoft Word interface.
+
+APA Style guidance is linked as a formatting reference; APA and Microsoft retain their respective trademarks and rights in their own linked resources. Naming Microsoft Word identifies the compatible application and does not imply affiliation or endorsement. EquWord is linked as a separate optional tool; it is not bundled and its policy is unchanged.
+
+OpenAI ChatGPT assisted with implementation, guide drafting and translation, and package checks. GyeongCheol Cho directed the project and is responsible for its contents.

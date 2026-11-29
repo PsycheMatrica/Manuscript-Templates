@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "review_date": "2026-11-29",
+  "template": {
+    "independently_constructed": true,
+    "fields": [
+      "REF Equation_Example \\h \\* CHARFORMAT",
+      "SEQ Equation \\* ARABIC",
+      "REF Table_Example \\h \\* CHARFORMAT",
+      "REF Figure_Example \\h \\* CHARFORMAT",
+      "SEQ Table \\* ARABIC",
+      "SEQ Figure \\* ARABIC",
+      "REF Appendix_A_Example \\h \\* CHARFORMAT",
+      "REF Appendix_B_Example \\h \\* CHARFORMAT",
+      "SEQ Appendix \\* ALPHABETIC",
+      "SEQ Appendix \\* ALPHABETIC"
+    ],
+    "bookmarks": [
+      "Equation_Example",
+      "Table_Example",
+      "Figure_Example",
+      "Appendix_A_Example",
+      "Appendix_B_Example"
+    ],
+    "macro_free": true,
+    "external_relationships": 0,
+    "editable_equations": 1,
+    "page_size": "US Letter",
+    "margins_inches": 1,
+    "body_font": "Times New Roman 12 pt",
+    "body_spacing": "double",
+    "first_line_indent_inches": 0.5,
+    "word_open_and_field_update": "passed in desktop Microsoft Word for Windows",
+    "rendered_pages_visually_reviewed": 7
+  },
+  "guides": {
+    "en_pages_visually_reviewed": 8,
+    "ko_pages_visually_reviewed": 8,
+    "original_svg_diagrams": 11,
+    "microsoft_screenshots": 0,
+    "exact_no_citation_policy": true,
+    "pdf_links": "HTTPS and mailto only"
+  },
+  "distribution": {
+    "name": "APA7_Methodological_Paper.zip",
+    "sha256": "b900c8c1f88a54715dc83918d2c4463de13495818d11a1cfca3d5233fde6c4d1",
+    "contents": {
+      "APA7_Methodological_Paper.dotx": "ae1a20ffbdf317d430a8ec50c9855d1fecc58a43c39ef9e7882466d96697768e",
+      "APA7_User_Guide.en.pdf": "fa069dadc5efd2c49ae0f5d70a25e6b3d3bdb2c2171c4790b6c8f2539ce946ff",
+      "APA7_User_Guide.ko.pdf": "7f3b3dd97b492ca2793062e8ea94d813826b659f4f970e3524d2f8107409cc4c",
+      "LICENSE.txt": "bccf369cd98c0e7bcb97e8d88488ecca073c035909f7dfcf109f1ff775c7f1f2",
+      "THIRD_PARTY_NOTICES.txt": "7497186ea5333918906dbb9b6bc8c9f7242699bf265b8531859d3b916672c7f3"
+    }
+  },
+  "zenodo": {
+    "integration_verified_enabled": true,
+    "archive_verification": "pending publication; verified identifiers will be recorded separately"
+  }
+}

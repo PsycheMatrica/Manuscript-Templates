@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="242" viewBox="0 0 900 242">
+<metadata>Copyright 2026 GyeongCheol Cho. CC BY-NC-SA 4.0. Original instructional diagram; not a screenshot or Microsoft interface.</metadata>
+<rect width="900" height="242" rx="12" fill="#f3f6f9"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#16344b">04  A numbered equation and its reference</text>
+<rect x="28" y="63" width="844" height="36" rx="5" fill="white" stroke="#c7d4df"/>
+<text x="44" y="87" font-family="Arial, sans-serif" font-size="19" fill="#182b3a">Text: see Equation (1)</text>
+<rect x="28" y="109" width="844" height="36" rx="5" fill="white" stroke="#c7d4df"/>
+<text x="44" y="133" font-family="Arial, sans-serif" font-size="19" fill="#182b3a">y = βx + ε                                      (1)</text>
+<rect x="28" y="155" width="844" height="36" rx="5" fill="white" stroke="#c7d4df"/>
+<text x="44" y="179" font-family="Arial, sans-serif" font-size="19" fill="#182b3a">The number is a SEQ Equation field</text>
+<text x="30" y="226" font-family="Arial, sans-serif" font-size="13" fill="#526675">Original schematic • Not a Microsoft Word screenshot</text>
+</svg>

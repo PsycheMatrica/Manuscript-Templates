@@ -1,0 +1,19 @@
+{
+  "creator": "GyeongCheol Cho",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "original instructional schematics",
+  "screenshot_count": 0,
+  "files": [
+    "word-template-location.svg",
+    "word-new-personal-template.svg",
+    "word-styles.svg",
+    "equation-example.svg",
+    "equation-table-layout.svg",
+    "table-figure-example.svg",
+    "table-caption.svg",
+    "cross-reference.svg",
+    "appendix-reference-example.svg",
+    "appendix-a-example.svg",
+    "appendix-b-example.svg"
+  ]
+}
