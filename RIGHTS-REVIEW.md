@@ -1,0 +1,14 @@
+# Publication checklist — not yet cleared
+
+Only project metadata and original project documentation are currently public. Do not add the existing template, PDF guides, screenshot files, or distribution archives until the applicable rights are resolved.
+
+1. Confirm that the Bow Valley College source permits public distribution of the adaptation, or independently rebuild the template using APA Style guidance without copying the original file.
+2. Review Microsoft screenshot permission terms. The current guides contain cropped screenshots and privacy redactions; Microsoft's published screenshot terms restrict alteration and use of portions. Obtain applicable permission, use screenshots that comply with the conditions, or replace the affected images with rights-cleared illustrations.
+3. Select a license for original contributions; do not apply it to third-party material beyond the rights actually held.
+4. Review and approve the source package and user guides. After release, update the website download, repository, documentation, release and citation links.
+5. Set up Zenodo for the repository, verify the archived files, and add the issued concept DOI and release DOI.
+
+Sources:
+- https://bowvalleycollege.libguides.com/apa7/formatting
+- https://bowvalleycollege.libanswers.com/faq/202831
+- https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions
