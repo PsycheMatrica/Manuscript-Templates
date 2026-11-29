@@ -35,8 +35,8 @@ The initial APA 7 template was adapted from the [Bow Valley College Library & Le
 
 Original project materials for which the author holds the necessary rights are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Attribution–NonCommercial–ShareAlike), consistent with EquWord. See [LICENSE.txt](LICENSE.txt) for the scope and full legal text. Third-party material is excluded unless separately licensed. Using a template does not by itself subject a researcher's original manuscript to this license.
 
-## Version and citation
+## Version and archiving
 
 The first public release is planned as v1.0.0. This public repository is the single source of truth for development and distribution; rights-cleared editable templates, Markdown guides, and their images will be maintained alongside the project documentation. Ready-to-use ZIP packages will be published through GitHub Releases. A separate private development repository is not required.
 
-If you choose to cite the project, use the author, title, year of release, version, and version-specific GitHub release URL. The project will be archived through the GitHub–Zenodo integration. The all-version Concept DOI and version-specific DOI will be recorded after Zenodo issues them; the GitHub release remains the primary download source. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
+Bibliographic metadata and persistent identifiers are provided for version identification and long-term preservation. The project will be archived through the GitHub–Zenodo integration. The all-version Concept DOI and version-specific DOI will be recorded after Zenodo issues them; the GitHub release remains the primary download source. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
