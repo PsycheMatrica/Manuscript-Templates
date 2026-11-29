@@ -6,4 +6,4 @@ The template and guides are not yet available from this repository. After rights
 
 ## Citation policy
 
-**No citation or acknowledgment is required merely for using this template to prepare a manuscript.** Citation is optional and appreciated. Sharing the licensed template or adaptations remains subject to the applicable license and attribution requirements.
+**No citation or acknowledgment is required merely for using this template to prepare a manuscript.** Sharing the licensed template or adaptations remains subject to the applicable license and attribution requirements.

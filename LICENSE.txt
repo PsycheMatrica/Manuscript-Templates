@@ -17,8 +17,8 @@ template and guides are pending release and rights review. See RIGHTS-REVIEW.md.
 
 This license does not claim rights in original manuscripts or other
 independent content created by users. Using a template does not by itself
-place a user's own scholarly work under this license. Citation is
-appreciated but is not required merely for using a template. Sharing the
+place a user's own scholarly work under this license. No citation or
+acknowledgment is required merely for using a template. Sharing the
 licensed materials remains subject to the license's attribution and
 other conditions. Contact: g.cho@psychematrica.org.
 

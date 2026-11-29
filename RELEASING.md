@@ -24,9 +24,9 @@ The Markdown guides and their images are the documentation source of truth. Gene
 
 ## Citation policy in release materials
 
-No citation or acknowledgment is required merely for using these templates to prepare a manuscript. Citation is entirely optional and appreciated. The license’s attribution requirements apply when sharing the licensed template or other licensed project materials, including adaptations, not simply when using a template to prepare an original manuscript.
+No citation or acknowledgment is required merely for using these templates to prepare a manuscript. The license’s attribution requirements apply when sharing the licensed template or other licensed project materials, including adaptations, not simply when using a template to prepare an original manuscript.
 
-Use this policy consistently in both English and Korean Markdown/PDF guides, GitHub Release notes, the website, and any editable Zenodo description. Korean wording: 이 템플릿을 이용하여 논문을 작성하는 것만으로는 인용이나 감사의 글을 작성할 의무가 없습니다. 인용은 전적으로 선택 사항입니다. 다만 라이선스가 적용되는 템플릿 또는 수정본 자체를 공유할 때에는 해당 라이선스의 저작자 표시 등 이용 조건을 준수해야 합니다.
+Use this policy consistently in both English and Korean Markdown/PDF guides, GitHub Release notes, the website, and any editable Zenodo description. Korean wording: 이 템플릿을 이용하여 논문을 작성하는 것만으로는 인용이나 감사의 글을 작성할 의무가 없습니다. 다만 라이선스가 적용되는 템플릿 또는 수정본 자체를 공유할 때에는 해당 라이선스의 저작자 표시 등 이용 조건을 준수해야 합니다.
 
 ## Publishing a release
 

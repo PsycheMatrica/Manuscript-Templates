@@ -9,7 +9,7 @@ Manuscript Templates is a collection of Microsoft Word templates developed by Ps
 
 ## Citation policy
 
-**No citation or acknowledgment is required to use these templates.** Citation is entirely optional and appreciated. The license’s attribution requirements apply when sharing the licensed template or other licensed project materials, including adaptations, not simply when using a template to prepare an original manuscript.
+**No citation or acknowledgment is required merely for using these templates to prepare a manuscript.** The license’s attribution requirements apply when sharing the licensed template or other licensed project materials, including adaptations, not simply when using a template to prepare an original manuscript.
 
 ## Templates
 
@@ -33,7 +33,7 @@ The initial APA 7 template was adapted from the [Bow Valley College Library & Le
 
 ## License
 
-Original project materials for which the author holds the necessary rights are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Attribution–NonCommercial–ShareAlike), consistent with EquWord. See [LICENSE.txt](LICENSE.txt) for the scope and full legal text. Third-party material is excluded unless separately licensed. Using a template does not by itself subject a researcher's original manuscript to this license. Citation is appreciated but not required merely for using a template.
+Original project materials for which the author holds the necessary rights are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Attribution–NonCommercial–ShareAlike), consistent with EquWord. See [LICENSE.txt](LICENSE.txt) for the scope and full legal text. Third-party material is excluded unless separately licensed. Using a template does not by itself subject a researcher's original manuscript to this license.
 
 ## Version and citation
 
