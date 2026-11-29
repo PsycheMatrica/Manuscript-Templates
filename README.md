@@ -7,6 +7,10 @@ Manuscript Templates is a collection of Microsoft Word templates developed by Ps
 **Contact:** [g.cho@psychematrica.org](mailto:g.cho@psychematrica.org)  
 **Project website:** [PsycheMatrica Lab — Manuscript Templates](https://psychematrica.org/software/manuscript-templates/)
 
+## Citation policy
+
+**No citation or acknowledgment is required to use these templates.** Citation is entirely optional and appreciated. The license’s attribution requirements apply when sharing the licensed template or other licensed project materials, including adaptations, not simply when using a template to prepare an original manuscript.
+
 ## Templates
 
 ### APA 7 — Methodological Paper
@@ -35,4 +39,4 @@ Original project materials for which the author holds the necessary rights are l
 
 The first public release is planned as v1.0.0. This public repository is the single source of truth for development and distribution; rights-cleared editable templates, Markdown guides, and their images will be maintained alongside the project documentation. Ready-to-use ZIP packages will be published through GitHub Releases. A separate private development repository is not required.
 
-Citation is optional. If citing the project, use the author, title, year of release, version, and version-specific GitHub release URL. The project will be archived through the GitHub–Zenodo integration. The all-version Concept DOI and version-specific DOI will be recorded after Zenodo issues them; the GitHub release remains the primary download source. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
+If you choose to cite the project, use the author, title, year of release, version, and version-specific GitHub release URL. The project will be archived through the GitHub–Zenodo integration. The all-version Concept DOI and version-specific DOI will be recorded after Zenodo issues them; the GitHub release remains the primary download source. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
