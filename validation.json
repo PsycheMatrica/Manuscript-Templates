@@ -50,10 +50,14 @@
       "APA7_User_Guide.ko.pdf": "7f3b3dd97b492ca2793062e8ea94d813826b659f4f970e3524d2f8107409cc4c",
       "LICENSE.txt": "bccf369cd98c0e7bcb97e8d88488ecca073c035909f7dfcf109f1ff775c7f1f2",
       "THIRD_PARTY_NOTICES.txt": "7497186ea5333918906dbb9b6bc8c9f7242699bf265b8531859d3b916672c7f3"
-    }
+    },
+    "stable_latest_download_status": 200
   },
   "zenodo": {
     "integration_verified_enabled": true,
-    "archive_verification": "pending publication; verified identifiers will be recorded separately"
+    "archive_verification": "passed after publication",
+    "concept_doi": "10.5281/zenodo.24665216",
+    "version_doi": "10.5281/zenodo.24665217",
+    "archive_contains_identical_distribution": true
   }
 }

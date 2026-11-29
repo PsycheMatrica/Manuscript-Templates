@@ -1,0 +1,21 @@
+{
+  "github_latest_status": 200,
+  "github_stable_download": "https://github.com/PsycheMatrica/Manuscript-Templates/releases/latest/download/APA7_Methodological_Paper.zip",
+  "version": "v1.0.0",
+  "source_commit": "ad360575e0c4f1c1a0ddf6250a0a59b818471cc7",
+  "distribution_sha256": "b900c8c1f88a54715dc83918d2c4463de13495818d11a1cfca3d5233fde6c4d1",
+  "distribution_size": 401107,
+  "zenodo_record": "https://zenodo.org/records/24665217",
+  "version_doi": "10.5281/zenodo.24665217",
+  "concept_doi": "10.5281/zenodo.24665216",
+  "zenodo_archive_md5": "057062fa60f3034f8d3dc2d4296f9ba0",
+  "embedded_distribution": "PsycheMatrica-Manuscript-Templates-00cf269/dist/APA7_Methodological_Paper.zip",
+  "archive_contains_identical_distribution": true,
+  "zip_contents": [
+    "APA7_Methodological_Paper.dotx",
+    "APA7_User_Guide.en.pdf",
+    "APA7_User_Guide.ko.pdf",
+    "LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt"
+  ]
+}

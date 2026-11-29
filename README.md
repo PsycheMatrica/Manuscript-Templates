@@ -41,7 +41,7 @@ Original project materials for which the author holds the necessary rights are l
 
 This public repository is the single source of truth for development and distribution. It maintains the editable template, Markdown guides, original SVG illustrations, PDF guides, and build sources. The reviewed ZIP is also stored under `dist/` so it is included in the tagged source archive preserved by Zenodo. GitHub Releases provides the primary ready-to-use download.
 
-Bibliographic metadata and persistent identifiers are provided for version identification and long-term preservation. The project will be archived through the GitHub–Zenodo integration. The all-version Concept DOI and version-specific DOI will be recorded after Zenodo issues them; the GitHub release remains the primary download source. See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
+Bibliographic metadata and persistent identifiers are provided for version identification and long-term preservation. Zenodo has preserved the v1.0.0 tagged repository, including the exact distribution ZIP. All versions: [10.5281/zenodo.24665216](https://doi.org/10.5281/zenodo.24665216). Version 1.0.0: [10.5281/zenodo.24665217](https://doi.org/10.5281/zenodo.24665217). The GitHub release remains the primary download source. See [archive verification](ARCHIVING.md). See [CHANGELOG.md](CHANGELOG.md) for changes and [RELEASING.md](RELEASING.md) for the release workflow.
 
 ## Rebuilding
 

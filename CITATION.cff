@@ -3,6 +3,7 @@ message: "No citation or acknowledgment is required merely for using these templ
 title: "Manuscript Templates"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.24665217
 date-released: 2026-11-29
 authors:
   - family-names: Cho
@@ -23,3 +24,7 @@ keywords:
   - academic writing
   - Microsoft Word
   - APA 7
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24665216
+    description: All-version archival identifier
